@@ -371,6 +371,7 @@ export default function App() {
                   )}
                 </h3>
                 <p className="muted">{p.line}</p>
+                {p.when && <p className="meta">{p.when}</p>}
                 <div className="tech-row">
                   {(TECH[p.name] ?? []).map(({ label, Icon }) => (
                     <span key={label} className="ticon" role="img" aria-label={label} title={label}>
@@ -378,7 +379,6 @@ export default function App() {
                     </span>
                   ))}
                 </div>
-                {p.when && <p className="meta">{p.when}</p>}
               </article>
             ))}
           </div>

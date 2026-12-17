@@ -209,13 +209,19 @@ main,
 .tech-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 12px;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 12px;
   color: var(--muted-foreground);
 }
 
 .ticon {
   display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
 }
 
 .sub {
@@ -436,6 +442,8 @@ main,
 }
 
 .cards.two .card {
+  display: flex;
+  flex-direction: column;
   padding: 12px 14px;
 }
 
