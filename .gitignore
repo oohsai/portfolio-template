@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+.env*
+
+# local tool state and design backups
+.agents/
+.claude/
+skills-lock.json
+.prev-*/
+.v1-saved/
+.v2-saved/
