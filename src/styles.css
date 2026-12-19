@@ -8,7 +8,7 @@
   --primary-foreground: oklch(1 0 0);
   --border: oklch(0.92 0 0);
   --ring: oklch(0 0 0);
-  --font-sans: Geist, system-ui, sans-serif;
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, 'Nimbus Sans', 'Liberation Sans', sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, monospace;
   --radius: 0.5rem;
   --shadow-sm: 0px 1px 2px 0px hsl(0 0% 0% / 0.18), 0px 1px 2px -1px hsl(0 0% 0% / 0.18);
