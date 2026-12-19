@@ -596,3 +596,186 @@ main,
 
 .px-dino { fill: var(--ink); }
 .px-ln { fill: var(--ink); }
+
+.designs-link {
+  margin-left: auto;
+  margin-right: 14px;
+  color: var(--muted-foreground);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+html.designs-page,
+html.designs-page body {
+  background: #0a0a0a;
+}
+
+main.designs {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #0a0a0a;
+  color: #fff;
+}
+
+.designs-bar {
+  position: absolute;
+  top: 3cqmin;
+  right: 4cqmin;
+  left: 4cqmin;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.designs-bar a:hover {
+  opacity: 0.7;
+}
+
+.poster {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  container-type: size;
+  transition: background 0.5s, color 0.5s;
+}
+
+.poster-stage {
+  --rsz: min(84cqh, 70cqw);
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  animation: poster-in 0.5s ease both;
+}
+
+@keyframes poster-in {
+  from { opacity: 0; }
+}
+
+.poster-rings {
+  width: var(--rsz);
+  height: var(--rsz);
+  fill: currentColor;
+  font-family: var(--font-sans);
+  font-weight: 500;
+}
+
+.designs .poster-rings {
+  animation: spin 80s linear infinite !important;
+  animation-duration: 80s !important;
+  animation-iteration-count: infinite !important;
+  will-change: transform;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.poster-title {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: calc(var(--rsz) * var(--ts, 0.17));
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 0.92;
+  text-align: center;
+}
+
+.poster-side {
+  position: absolute;
+  top: 50%;
+  font-size: min(9cqh, 8cqw);
+  font-weight: 700;
+  font-feature-settings: 'tnum';
+  letter-spacing: -0.02em;
+  line-height: 1;
+  writing-mode: vertical-rl;
+  white-space: nowrap;
+}
+
+.poster-left {
+  left: 3cqw;
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.poster-right {
+  right: 3cqw;
+  transform: translateY(-50%);
+}
+
+.poster-mark {
+  position: absolute;
+  bottom: 4cqmin;
+  left: 4cqmin;
+  font-size: 4cqmin;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.poster-tag {
+  position: absolute;
+  right: 4cqmin;
+  bottom: 4cqmin;
+  padding: 0.5cqmin 2cqmin;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 2.6cqmin;
+  font-weight: 500;
+}
+
+.designs-ctl {
+  position: absolute;
+  bottom: 3.2cqmin;
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transform: translateX(-50%);
+}
+
+.designs-ctl > button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font-size: 16px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.designs-ctl > button:hover {
+  opacity: 1;
+}
+
+.designs-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.designs-dots button {
+  color: inherit;
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.3;
+  cursor: pointer;
+}
+
+.designs-dots button.on {
+  opacity: 1;
+}
