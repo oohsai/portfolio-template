@@ -315,6 +315,9 @@ export default function App() {
           <p className="identity-name">{me.name}</p>
           <p className="identity-time">Time in Hyderabad · {time}</p>
         </div>
+        <a className="designs-link" href="/designs">
+          Designs
+        </a>
         <button
           className="theme-toggle"
           type="button"
